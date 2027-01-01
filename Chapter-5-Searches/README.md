@@ -1,11 +1,11 @@
 # Chapter-5-Searches
 
-This folder contains two notebooks to hunt for GW250114 --- one via a modelled approach, the other via a minimally modelled approach.
+This folder contains two notebooks to hunt for GW250114—one via a modelled approach and the other via a minimally modelled approach.
 
-To run the notebooks, one need to first create a conda environment with the requisite packages. You can do so by running 
+To run the notebooks, first create a conda environment with the required packages. You can do so by running 
 `conda env create -f environment.yaml`
 
-and you will also need to download the data which you can do by running:
+and you will also need to download the data, which you can do by running:
 
 ```
 mkdir -p data && cd data/
