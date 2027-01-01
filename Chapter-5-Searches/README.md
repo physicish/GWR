@@ -1,6 +1,6 @@
 # Chapter-5-Searches
 
-This folder contains two notebooks to hunt for GW250114 --- one via a modelled approach, other via a minimally modeleld approach.
+This folder contains two notebooks to hunt for GW250114 --- one via a modelled approach, the other via a minimally modelled approach.
 
 To run the notebooks, one need to first create a conda environment with the requisite packages. You can do so by running 
 `conda env create -f environment.yaml`
@@ -13,4 +13,4 @@ curl -O https://gwosc.org/archive/data/O4b_4KHZ_R1/1420820480/H-H1_GWOSC_O4b_4KH
 curl -O https://gwosc.org/archive/data/O4b_4KHZ_R1/1420820480/L-L1_GWOSC_O4b_4KHZ_R1-1420877824-4096.hdf5
 ```
 
-Ensure that everything is in the same environment
+Ensure that everything is in the same folder
