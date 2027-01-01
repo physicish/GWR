@@ -1,0 +1,14 @@
+name: gwr-searches
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib-base
+  - h5py
+  - palettable
+  - python-lal
+  - python-lalsimulation
+  - jupyterlab
