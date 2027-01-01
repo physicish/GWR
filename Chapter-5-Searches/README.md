@@ -1,17 +1,16 @@
 # Chapter-5-Searches
 
-This folder contains materials for **Chapter 5 Searches**.
+This folder contains two notebooks to hunt for GW250114 --- one via a modelled approach, other via a minimally modeleld approach.
 
-## Contents
+To run the notebooks, one need to first create a conda environment with the requisite packages. You can do so by running 
+`conda env create -f environment.yaml`
 
-Add chapter-specific materials here, such as:
+and you will also need to download the data which you can do by running:
 
-- Python scripts
-- Jupyter notebooks
-- Figures
-- Data files
-- Notes
+```
+mkdir -p data && cd data/
+curl -O https://gwosc.org/archive/data/O4b_4KHZ_R1/1420820480/H-H1_GWOSC_O4b_4KHZ_R1-1420877824-4096.hdf5
+curl -O https://gwosc.org/archive/data/O4b_4KHZ_R1/1420820480/L-L1_GWOSC_O4b_4KHZ_R1-1420877824-4096.hdf5
+```
 
-## Notes
-
-Please keep all files for this chapter inside this folder and use pull requests for changes to `main`.
+Ensure that everything is in the same environment
