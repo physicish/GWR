@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated data, checkpoints and evaluation output are not tracked.
+*.h5
+*.hdf
+*.hdf5
+*.pt
+runs/
+data/
